@@ -2,7 +2,7 @@ Basic structure of the ROL objective computation for training:
 | ROL Objective                                     | Primal             | Forward Derivative | Adjoint Derivative | Python Hook        |
 | :---                                              | :---:              | :---:              | :---:              | :---:              |
 | Loop over data points                             |                    |                    |                    |                    |
-| &nbsp;&nbsp; ├── Load IC                          | :white_check_mark: |                    |                    |                    |
+| &nbsp;&nbsp; ├── Load IC                          |                    |                    |                    |                    |
 | &nbsp;&nbsp; ├── Load FC                          |                    |                    |                    |                    |
 | &nbsp;&nbsp; ├── Integrate from IC to FC          | :white_check_mark: |                    |                    |                    |
 | &nbsp;&nbsp; ├── Evaluate and accumulate loss     |                    |                    |                    |                    |
