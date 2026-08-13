@@ -8,3 +8,9 @@
 | &nbsp;&nbsp; ├── Evaluate and accumulate loss     |                    |                    |                    |                    |
 
 
+| Integrate from IC to FC                           | Primal             | Forward Derivative | Adjoint Derivative | Python Hook        |
+| :---                                              | :---:              | :---:              | :---:              | :---:              |
+| Loop over time steps                              | :white_check_mark: |                    |                    |                    |
+| &nbsp;&nbsp; ├── CAAR                             | :white_check_mark: | :white_check_mark: | :white_check_mark: |                    |
+| &nbsp;&nbsp; ├── DIRK                             | :white_check_mark: | :white_check_mark: | :white_check_mark: |                    |
+
