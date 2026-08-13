@@ -1,4 +1,4 @@
-
+Basic structure of the ROL objective computation for training:
 | ROL Objective                                     | Primal             | Forward Derivative | Adjoint Derivative | Python Hook        |
 | :---                                              | :---:              | :---:              | :---:              | :---:              |
 | Loop over data points                             |                    |                    |                    |                    |
@@ -7,7 +7,7 @@
 | &nbsp;&nbsp; ├── Integrate from IC to FC          | :white_check_mark: |                    |                    |                    |
 | &nbsp;&nbsp; ├── Evaluate and accumulate loss     |                    |                    |                    |                    |
 
-
+Structure of the HOMMEXX time integration loop (very incomplete):
 | Integrate from IC to FC                           | Primal             | Forward Derivative | Adjoint Derivative | Python Hook        |
 | :---                                              | :---:              | :---:              | :---:              | :---:              |
 | Loop over time steps                              | :white_check_mark: |                    |                    |                    |
