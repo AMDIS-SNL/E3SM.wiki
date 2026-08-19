@@ -12,6 +12,12 @@ Structure of the HOMMEXX time integration loop (very incomplete):
 | :---                                              | :---:              | :---:              | :---:              | :---:              |
 | Loop over time steps (`prim_main`)                | :white_check_mark: |                    |                    |                    |
 | &nbsp; Loop over subcycles (`prim_main`)          | :white_check_mark: |                    |                    |                    |
+| &nbsp;&nbsp; `prim_run_subcycle`)                 | :white_check_mark: |                    |                    |                    |
+| &nbsp;&nbsp;&nbsp; `prim_run_subcycle_c`)         | :white_check_mark: |                    |                    |                    |
+| &nbsp;&nbsp;&nbsp;&nbsp; tracers_levels?          | :white_check_mark: |                    |                    |                    |
+| &nbsp;&nbsp;&nbsp;&nbsp; cam_forcing?             | :white_check_mark: |                    |                    |                    |
+| &nbsp;&nbsp;&nbsp;&nbsp; prim_step                | :white_check_mark: |                    |                    |                    |
+| &nbsp;&nbsp;&nbsp;&nbsp; vertical remap?          | :white_check_mark: |                    |                    |                    |
 | &nbsp;&nbsp; ├── CAAR                             | :white_check_mark: | :white_check_mark: | :white_check_mark: |                    |
 | &nbsp;&nbsp; ├── DIRK                             | :white_check_mark: | :white_check_mark: | :white_check_mark: |                    |
 
