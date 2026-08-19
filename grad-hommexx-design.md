@@ -19,7 +19,7 @@ Structure of the HOMMEXX time integration loop (very incomplete):
 | &nbsp;&nbsp;&nbsp;&nbsp; `prim_step`              | :white_check_mark: |                    |                    |                    |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `prim_advance_exp` | :white_check_mark: |                    |                    |                    |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `ttype_5_timestep` | :white_check_mark: |                    |                    |                    |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CAAR   | :white_check_mark: | :white_check_mark: | :white_check_mark: |                    |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CAAR | :white_check_mark: | :white_check_mark: | :white_check_mark: |                    |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; tracers?           | :white_check_mark: |                    |                    |                    |
 | &nbsp;&nbsp;&nbsp;&nbsp; vertical remap?          | :white_check_mark: |                    |                    |                    |
 | &nbsp;&nbsp; ├── DIRK                             | :white_check_mark: | :white_check_mark: | :white_check_mark: |                    |
