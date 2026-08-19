@@ -28,5 +28,5 @@ Structure of the HOMMEXX time integration loop (very incomplete):
 | &nbsp;&nbsp;&nbsp;&nbsp; vertical remap?                     | :white_check_mark: |                    |                    |                    |
 
 Questions:
-1. Do we need to do anything with tracers, remap, `HybridVCoord`, or `LimiteFunctor`? Or is there a version of a problem where we don't need these?
+1. Do we need to do anything with tracers, forcing, remap, `HybridVCoord`, or `LimiteFunctor`? Or is there a version of a problem where we don't need these?
 2. Where does the neural network plug into this?
