@@ -10,7 +10,8 @@ Basic structure of the ROL objective computation for training:
 Structure of the HOMMEXX time integration loop (very incomplete):
 | Integrate from IC to FC                           | Primal             | Forward Derivative | Adjoint Derivative | Python Hook        |
 | :---                                              | :---:              | :---:              | :---:              | :---:              |
-| Loop over time steps                              | :white_check_mark: |                    |                    |                    |
+| Loop over time steps (`prim_main`)                | :white_check_mark: |                    |                    |                    |
+| &nbsp; Loop over subcycles (`prim_main`)          | :white_check_mark: |                    |                    |                    |
 | &nbsp;&nbsp; ├── CAAR                             | :white_check_mark: | :white_check_mark: | :white_check_mark: |                    |
 | &nbsp;&nbsp; ├── DIRK                             | :white_check_mark: | :white_check_mark: | :white_check_mark: |                    |
 
