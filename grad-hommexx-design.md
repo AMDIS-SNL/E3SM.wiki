@@ -38,7 +38,7 @@ Comments:
   2. Create a duplicate time integration hierarchy that does the forward sensitivity without using Fad as the global scalar type.
   3. Incrementally replace components that use the Jacobian-vector product implementation as they come online.
   4. Create a FIFO data structure for storing state variables.
-  5. Modify the forward integration to push states into the FIFO and modify the forward sensitivity integrator to pull them back out.
+  5. Modify the forward integration to push states into the FIFO and modify the forward sensitivity integrator to pull them back out.  The structure of this will be do a full forward integration followed by a full sensitivity integration.  At this point, we will have a structure that mirrors the adjoint integration infrastructure but goes forward in time and should provide identical results to the initial version using a global Fad scalar type.
   6. Create the adjoint time integration hierarchy that goes backwards (not sure how we can independently test this is correct).
   7. Create a stack data structure for storing state variables.
   8. Modify the forward integration to push states into the stack and pop them out in the adjoint integrator.
