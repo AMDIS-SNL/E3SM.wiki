@@ -2,6 +2,9 @@
 
 This test is a dynamics + forcing idealized test case; atmosphere-only, no topography, non-hydrostatic dynamics plus the Reed-Jablonowski "simple physics" package where all water vapor above the saturation point is immediately condensed to rain.  It provides an example of how forcing can be coupled to dynamics.
 
+
+## Call tree
+
 Claude produced the call tree, below.  The Fortran-C bridging is only necessary because simple physics exists only in the Fortran (it hasn't been ported to C++/Kokkos yet); if the forcing comes from C++/Kokkos, some of the calls below can be removed.  The main time step driver is still on the Fortran side.
 
 ```
