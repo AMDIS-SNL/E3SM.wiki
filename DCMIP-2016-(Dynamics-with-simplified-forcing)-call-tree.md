@@ -5,7 +5,7 @@ This test is a dynamics + forcing idealized test case; atmosphere-only, no topog
 
 ## Call tree
 
-Claude produced the call tree, below.  The Fortran-C bridging is only necessary because simple physics exists only in the Fortran (it hasn't been ported to C++/Kokkos yet); if the forcing comes from C++/Kokkos, some of the calls below can be removed.  The main time step driver is still on the Fortran side.
+Claude produced the call tree, below.  The main time step driver is still on the Fortran side.  The Fortran-C bridging is only necessary because simple physics exists only in the Fortran (it hasn't been ported to C++/Kokkos yet).  These bridges could be replaced with nanobind hooks to python or, if the forcing comes from C++/Kokkos, some of the calls below can be removed.  
 
 ```
 prim_main   (Fortran top-level)                            prim_main.F90:258
