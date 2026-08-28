@@ -10,6 +10,10 @@ Short for "physical parameterizations" of processes that are either unrepresente
 
 ## Differential equations
 
+We are concerned with systems of equations of the form 
+$$ \frac{dU}{dt} = F(U),$$
+and we are decomposing the right hand side dynamics, $F$, in to a ``dynamics'' and ``physics.''  In the terminology of dynamical systems, the right hand side $F$ is the _vector field_.   It is associated with a trajectory $U(t)$, when solved.   In a time-discretized setting, trajectories are approximated by the _flow_ or _flow map_, $U_{n+1} = \Phi(U_n)$.
+
 ### Tendency
 
 A right-hand side term for a differential equation. For example, in the equation
