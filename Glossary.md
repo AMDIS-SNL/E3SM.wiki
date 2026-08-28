@@ -12,7 +12,7 @@ Short for "physical parameterizations" of processes that are either unrepresente
 
 We are concerned with systems of equations of the form 
 $$ \frac{dU}{dt} = F(U),$$
-and we are decomposing the right hand side dynamics, $F$, in to a ``dynamics'' and ``physics.''  In the terminology of dynamical systems, the right hand side $F$ is the _vector field_.   It is associated with a trajectory $U(t)$, when solved.   In a time-discretized setting, trajectories are approximated by the _flow_ or _flow map_, $U_{n+1} = \Phi(U_n)$.
+and we are decomposing the right hand side dynamics, $F$, in to a "dynamics" and "physics."  In the terminology of dynamical systems, the right hand side $F$ is the _vector field_.   It is associated with a trajectory $U(t)$, when solved.   In a time-discretized setting, trajectories are approximated by the _flow_ or _flow map_, $U_{n+1} = \Phi(U_n)$.
 
 ### Tendency
 
@@ -20,7 +20,7 @@ A right-hand side term for a differential equation. For example, in the equation
 
 $$\frac{dU}{dt} = H(U) + P(U) \tag{1}$$
 
-both $H(U)$ and $P(U)$ represent or provide tendencies.  In our case, $H(U)$ provides the _dynamics_ tendencies, which we associate with Homme, and $P(U)$ provides the physics tendencies, which we are planning to replace with a neural network.
+both $H(U)$ and $P(U)$ represent or provide tendencies.  In our case, $H(U)$ provides the _dynamics_ tendencies, which we associate with Homme, and $P(U)$ provides the physics tendencies, which we are planning to replace with a neural network.  Tendencies correspond to dynamical systems' vector fields.
 
 ### Adjustment or update
 
@@ -28,4 +28,4 @@ An adjustment, or update, to the current discrete state. For example, if equatio
 
 $$U_{n+1} = U_n + \Delta t\left(H(U_n) + P(U_n)\right)$$
 
-then the adjustment/update is $U_{n+1} - U_n = \Delta t\left(H(U_n) + P(U_n)\right)$.
+then the adjustment/update is $U_{n+1} - U_n = \Delta t\left(H(U_n) + P(U_n)\right)$.  Adjustments/updates are applied directly to the trajectory or flow.
