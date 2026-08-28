@@ -16,7 +16,7 @@ A right-hand side term for a differential equation. For example, in the equation
 
 $$\frac{dU}{dt} = H(U) + P(U) \tag{1}$$
 
-both $H(U)$ and $P(U)$ represent or provide tendencies.
+both $H(U)$ and $P(U)$ represent or provide tendencies.  In our case, $H(U)$ provides the _dynamics_ tendencies, which we associate with Homme, and $P(U)$ provides the physics tendencies, which we are planning to replace with a neural network.
 
 ### Adjustment
 
