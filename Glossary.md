@@ -18,10 +18,10 @@ $$\frac{dU}{dt} = H(U) + P(U) \tag{1}$$
 
 both $H(U)$ and $P(U)$ represent or provide tendencies.  In our case, $H(U)$ provides the _dynamics_ tendencies, which we associate with Homme, and $P(U)$ provides the physics tendencies, which we are planning to replace with a neural network.
 
-### Adjustment
+### Adjustment or update
 
-An adjustment to the current discrete state. For example, if equation (1) is solved with a simple forward Euler time integration,
+An adjustment, or update, to the current discrete state. For example, if equation (1) is solved with a simple forward Euler time integration,
 
 $$U_{n+1} = U_n + \Delta t\left(H(U_n) + P(U_n)\right)$$
 
-then the adjustment is $U_{n+1} - U_n = \Delta t\left(H(U_n) + P(U_n)\right)$.
+then the adjustment/update is $U_{n+1} - U_n = \Delta t\left(H(U_n) + P(U_n)\right)$.
