@@ -1,5 +1,11 @@
 ## Atmospheric modeling terms
 
+Atmospheric models rely on _process splitting_, where the forcing terms for the PDEs are split into two types:
+
+$$ \frac{dU}{dt} = H(U) + P(U)$$
+
+where $H(U)$ represents the known dynamics and includes the usual Euler equation terms such as the pressure gradient and gravity, and $P(U)$ represents physical parameterizations of sub-grid scale processes such as turbulence, or external forcing not included in the PDE, such as solar radiation.
+
 ### Dynamics
 
 Physical processes explicitly represented by the equations of fluid motion. Examples include the Coriolis force and the pressure gradient force. For this project, dynamics are defined in [Taylor et al., _JAMES_ (2020)](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2019MS001783).
